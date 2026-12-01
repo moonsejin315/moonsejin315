@@ -11,11 +11,11 @@
 </p>
 
 <p>
-  <a href="#projects-대표-프로젝트"><code>~/projects</code></a> &nbsp;
-  <a href="#cases-문제-해결-사례"><code>~/cases</code></a> &nbsp;
-  <a href="#stack-보유-기술"><code>~/stack</code></a> &nbsp;
-  <a href="#log-학력--자격--활동"><code>~/log</code></a> &nbsp;
-  <a href="#contact-연락"><code>~/contact</code></a>
+  <a href="#user-content-projects-대표-프로젝트"><code>~/projects</code></a> &nbsp;
+  <a href="#user-content-cases-문제-해결-사례"><code>~/cases</code></a> &nbsp;
+  <a href="#user-content-stack-보유-기술"><code>~/stack</code></a> &nbsp;
+  <a href="#user-content-log-학력--자격--활동"><code>~/log</code></a> &nbsp;
+  <a href="#user-content-contact-연락"><code>~/contact</code></a>
 </p>
 
 </div>
@@ -28,7 +28,8 @@
 // 실제 계정과 데이터로 운영합니다.
 const moonSejin = {
   role: '신입 · AX / AI 자동화',
-  education: '상명대 소프트웨어학과 (2025.08)',
+  education:
+    '상명대 소프트웨어학과 (2025.08)',
   location: 'Seoul',
   workflow: [
     '목표·완료 조건',
