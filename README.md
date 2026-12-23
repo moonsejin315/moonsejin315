@@ -44,7 +44,7 @@
 
 ### <code>01</code> 청년모아모아 · 에이전트 운영 파이프라인
 
-흩어진 청년 정책을 모아 콘텐츠로 만들고, 측정해서 다시 고치는 루프입니다. 웹 · 중계 API · 앱인토스 미니앱 · 운영 콘솔로 구성했습니다. <sub>(2026.09 ~ 현재)</sub>
+흩어진 청년 정책을 모아 콘텐츠로 만들고, 측정해서 다시 고치는 루프입니다. 웹 · 중계 API · 앱인토스 미니앱 · 운영 콘솔로 구성했습니다. <sub>(2026.09 ~ 현재)</sub><br><sub>⏸ 게시 자동화는 잠시 멈춘 상태이며, 지표 수집은 계속 실행 중입니다.</sub>
 
 <p>
 <a href="https://www.instagram.com/youth.collect/"><picture><source media="(max-width: 600px)" srcset="assets/pipeline-mobile.svg"><img src="assets/pipeline.svg" alt="청년모아모아 루프: 수집, 제작, 게시, 측정, 개선 후 반복" width="100%"></picture></a>

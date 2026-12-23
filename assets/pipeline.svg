@@ -22,7 +22,7 @@
 <text x="360" y="136.92000000000002" class="k" font-size="15" fill="#8b9bb8" text-anchor="middle">AI 구성 · 코드 대조</text><rect x="508" y="34" width="184" height="124" rx="14" fill="#241c10" stroke="#fbbf24"/>
 <text x="600" y="67.48" class="m b" font-size="17" fill="#fbbf24" text-anchor="middle">publish()</text>
 <text x="600" y="107.16" class="k b" font-size="22" fill="#e6edf3" text-anchor="middle">게시</text>
-<text x="600" y="136.92000000000002" class="k" font-size="15" fill="#8b9bb8" text-anchor="middle">월·수·금 · 점검·보류</text><rect x="748" y="34" width="184" height="124" rx="14" fill="#101a2f" stroke="#263552"/>
+<text x="600" y="136.92000000000002" class="k" font-size="15" fill="#8b9bb8" text-anchor="middle">점검·보류 · 일시 중지</text><rect x="748" y="34" width="184" height="124" rx="14" fill="#101a2f" stroke="#263552"/>
 <text x="840" y="67.48" class="m b" font-size="17" fill="#5eead4" text-anchor="middle">measure()</text>
 <text x="840" y="107.16" class="k b" font-size="22" fill="#e6edf3" text-anchor="middle">측정</text>
 <text x="840" y="136.92000000000002" class="k" font-size="15" fill="#8b9bb8" text-anchor="middle">지표 3시간마다</text><rect x="988" y="34" width="184" height="124" rx="14" fill="#241c10" stroke="#fbbf24"/>
