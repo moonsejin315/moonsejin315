@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-<a href="https://moonsejin-resume.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" alt="문세진 MOON SEJIN. AI 에이전트 · 업무 자동화. AI 에이전트에게 목표와 완료 조건을 맡기고, 결과를 검증해 서비스로 배포·운영합니다." width="100%"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" alt="문세진 MOON SEJIN. AI 에이전트 · 업무 자동화. AI 에이전트에게 목표와 완료 조건을 맡기고, 결과를 검증해 서비스로 배포·운영합니다." width="100%"></picture>
 </p>
 
 <p>
@@ -19,7 +19,7 @@
 ## <code>~/capabilities</code> 할 수 있는 것
 
 <p>
-<a href="#user-content-builds-만든-것"><picture><source media="(max-width: 600px)" srcset="assets/capabilities-mobile.svg"><img src="assets/capabilities.svg" alt="에이전트 설계·운영: 5 개 에이전트. 제작·게시·수집·분석·콘솔로 역할 분리, AI가 할 일과 결정적 스크립트를 구분 / 검증 자동화: 32 개 규칙. 규칙 ID별로 코드·사람 검수를 구분, pytest 160+ 를 push마다 자동 실행 / 업무 자동화: 90→2 분. 수련원 반복 업무 자동화, 점주 정보 수정: 60분 → 하루 확인 3분 / 배포·운영: 4 개 구성. 웹 · 중계 API · 미니앱 · 운영 콘솔, 컴퓨터가 꺼져 있어도 클라우드에서 실행 / 데이터·측정: 3h 마다 수집. 게시물 지표를 모아 개선안 제안, 표본 5건 미만이면 판단 보류 / 문제 정의·설득: 71 팀 중 결선. 담당자 인터뷰로 규칙부터 정리, 반대 의견은 최소 버전 시연으로 설득" width="100%"></picture></a>
+<a href="#user-content-builds-만든-것"><picture><source media="(max-width: 600px)" srcset="assets/capabilities-mobile.svg"><img src="assets/capabilities.svg" alt="에이전트 설계·운영: 5 개 에이전트. 제작·게시·수집·분석·콘솔로 역할 분리, AI가 할 일과 결정적 스크립트를 구분 / 검증 자동화: 32 개 규칙. 규칙 ID별로 코드·사람 검수를 구분, pytest 160+ 를 push마다 자동 실행 / 업무 자동화: 90→2 분. 수련원 반복 업무 자동화, 점주 정보 수정: 60분 → 하루 확인 3분 / 배포·운영: 4 개 구성. 웹 · 중계 API · 미니앱 · 운영 콘솔, 컴퓨터가 꺼져 있어도 클라우드에서 실행 / 데이터·측정: 3h 마다 수집. 게시물 지표를 모아 개선안 제안, 표본 5건 미만이면 판단 보류 / 문제 정의·설득: 71 팀 중 결선. 담당자 인터뷰로 규칙부터 정리, 반대 의견은 최소 버전 시연으로 설득" width="100%"></picture>
 </p>
 
 <br>
@@ -27,7 +27,7 @@
 ## <code>~/how-i-work</code> 일하는 방식
 
 <p>
-<a href="#user-content-builds-만든-것"><picture><source media="(max-width: 600px)" srcset="assets/workflow-mobile.svg"><img src="assets/workflow.svg" alt="일하는 방식: 목표·완료 조건, 에이전트 위임, 코드로 검증, 사람 판단, 배포·측정 후 반복" width="100%"></picture></a>
+<a href="#user-content-builds-만든-것"><picture><source media="(max-width: 600px)" srcset="assets/workflow-mobile.svg"><img src="assets/workflow.svg" alt="일하는 방식: 목표·완료 조건, 에이전트 위임, 코드로 검증, 사람 판단, 배포·측정 후 반복" width="100%"></picture>
 </p>
 
 | 원칙 | 실제로 한 것 |
@@ -47,7 +47,7 @@
 흩어진 청년 정책을 모아 콘텐츠로 만들고, 측정해서 다시 고치는 루프입니다. 웹 · 중계 API · 앱인토스 미니앱 · 운영 콘솔로 구성했습니다. <sub>(2026.09 ~ 현재)</sub><br><sub>⏸ 게시 자동화는 잠시 멈춘 상태이며, 지표 수집은 계속 실행 중입니다.</sub>
 
 <p>
-<a href="https://www.instagram.com/youth.collect/"><picture><source media="(max-width: 600px)" srcset="assets/pipeline-mobile.svg"><img src="assets/pipeline.svg" alt="청년모아모아 루프: 수집, 제작, 게시, 측정, 개선 후 반복" width="100%"></picture></a>
+<a href="https://www.instagram.com/youth.collect/"><picture><source media="(max-width: 600px)" srcset="assets/pipeline-mobile.svg"><img src="assets/pipeline.svg" alt="청년모아모아 루프: 수집, 제작, 게시, 측정, 개선 후 반복" width="100%"></picture>
 </p>
 
 - **분리** — 에이전트 5개와 결정적 스크립트. 기획·카피는 로컬 예약 작업의 AI, 게시·지표 수집은 GitHub Actions가 맡아 추가 API 결제 없이 동작하도록 설계
@@ -117,7 +117,6 @@
 ## <code>~/contact</code> 연락
 
 <p>
-<a href="https://moonsejin-resume.vercel.app"><img src="https://img.shields.io/badge/.%2Fresume%20----open-17253F?style=for-the-badge&logo=vercel&logoColor=5EEAD4" alt="./resume --open"></a>
 <a href="mailto:moonsejin315@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 <a href="https://www.linkedin.com/in/%EC%84%B8%EC%A7%84-%EB%AC%B8-9b91832b3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://public.tableau.com/app/profile/sejin.moon/vizzes"><img src="https://img.shields.io/badge/Tableau%20Public-006F8E?style=for-the-badge" alt="Tableau Public"></a>
